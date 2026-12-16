@@ -14,78 +14,49 @@
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;600;700;800;900&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Commissioner:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/site.css" />
   </head>
   <body data-page="home" data-nav="home">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
-    <main id="main-content" class="page-main" tabindex="-1">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero__inner">
-          <div class="hero__copy">
-            <p class="eyebrow">Barber and grooming club</p>
-            <h1 id="hero-title">A sharp cut, a hot towel, and no rush.</h1>
-            <p class="lede">A four-chair barbershop working in classic cuts, skin fades, beard shaping, and straight razor shaves. Walk in or send an appointment request.</p>
-            <div class="hero__actions">
-              <a class="btn btn--primary" href="pages/services.html">Read the chair list</a>
-              <a class="btn btn--ghost" href="pages/visit.html">Visit the shop</a>
-            </div>
-          </div>
-          <div class="hero__media" style="--tint: #f0e8dc">
-            <img src="assets/images/items/classic-scissor-cut.png" alt="Classic Scissor Cut" width="720" height="720" decoding="async" />
-            <span class="badge">House cut</span>
-          </div>
+        <main id="main-content" class="page-main" tabindex="-1">
+      <section class="bb-poster" aria-labelledby="hero-title">
+        <div class="bb-poster__rail"><span>Est. 2019</span><span>Four chairs</span><span>Walk-ins welcome</span></div>
+        <div class="bb-poster__main">
+          <p class="eyebrow">Barber and grooming club</p>
+          <h1 id="hero-title">A sharp cut, a hot towel, and no rush.</h1>
+          <p class="lede">A four-chair barbershop working in classic cuts, skin fades, beard shaping, and straight razor shaves. Walk in or send an appointment request.</p>
+          <div class="hero__actions"><a class="btn btn--primary" href="pages/services.html">Read the chair list</a><a class="btn btn--ghost" href="pages/visit.html">Visit the shop</a></div>
         </div>
+        <figure class="bb-poster__ticket" style="--tint: #f0e8dc"><span class="bb-hole"></span><img src="assets/images/items/classic-scissor-cut.png" alt="Classic Scissor Cut" width="720" height="720" decoding="async" /><figcaption><strong>Classic Scissor Cut</strong><span>House cut</span></figcaption></figure>
       </section>
-
-      <section class="section" aria-labelledby="featured-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Featured</p>
-            <h2 id="featured-title">Start with three Ironcomb picks.</h2>
-          </div>
-          <a class="text-link" href="pages/services.html">View all</a>
-        </div>
+      <div class="bb-rules" aria-hidden="true"><span>Hot towel every shave</span><span>Scissor cuts shaped to the head</span><span>Complimentary neck tidy</span></div>
+      <section class="bb-services" aria-labelledby="featured-title">
+        <div class="section-heading"><div><p class="eyebrow">Chair tags</p><h2 id="featured-title">Start with three Ironcomb picks.</h2></div><a class="text-link" href="pages/services.html">Read the chair list</a></div>
         <div id="featured-grid" class="item-grid item-grid--three"></div>
       </section>
-
-      <section class="story-band" aria-labelledby="story-title">
-        <div class="story-band__inner">
-          <div>
-            <p class="eyebrow">About the Ironcomb list</p>
-            <h2 id="story-title">Old tools, steady hands, clean lines.</h2>
-            <p>Ironcomb is a barber shop run by three barbers who take their time. Every cut finishes with a hot towel, a brush down, and a short note on how to keep the shape at home.</p>
-            <a class="text-link" href="pages/journal.html">Read grooming notes</a>
-          </div>
-          <dl class="fact-row"><div><dt>Chairs</dt><dd>Four walk-in seats</dd></div><div><dt>Open</dt><dd>Tue to Sat, 09:00</dd></div><div><dt>Hot towel</dt><dd>With every shave</dd></div></dl>
-        </div>
+      <section class="bb-ritual" aria-labelledby="bb-ritual-title">
+        <div class="bb-ritual__head"><p class="eyebrow">The ritual</p><h2 id="bb-ritual-title">Four steps in the chair.</h2></div>
+        <ol class="bb-ritual__steps">
+          <li><span>1</span><h3>Talk</h3><p>We look at how the hair sits before the cape goes on.</p></li>
+          <li><span>2</span><h3>Cut</h3><p>Scissor or clipper work shaped to your head and routine.</p></li>
+          <li><span>3</span><h3>Hot towel</h3><p>A warm towel, a cool finish, and a brush down.</p></li>
+          <li><span>4</span><h3>Aftercare</h3><p>Two sentences on how to keep the shape at home.</p></li>
+        </ol>
       </section>
-
-      <section class="section" aria-labelledby="home-journal-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Grooming notes</p>
-            <h2 id="home-journal-title">Notes from the chairs and the shelf.</h2>
-          </div>
-          <a class="text-link" href="pages/journal.html">Read all notes</a>
-        </div>
+      <section class="bb-story" aria-labelledby="story-title">
+        <div><p class="eyebrow">About the shop</p><h2 id="story-title">Old tools, steady hands, clean lines.</h2><p>Ironcomb is a barber shop run by three barbers who take their time. Every cut finishes with a hot towel, a brush down, and a short note on how to keep the shape at home.</p><a class="text-link" href="pages/journal.html">Read grooming notes</a></div>
+        <dl class="fact-row"><div><dt>Chairs</dt><dd>Four walk-in seats</dd></div><div><dt>Open</dt><dd>Tue to Sat, 09:00</dd></div><div><dt>Hot towel</dt><dd>With every shave</dd></div></dl>
+      </section>
+      <section class="bb-journal" aria-labelledby="home-journal-title">
+        <div class="section-heading"><div><p class="eyebrow">Grooming notes</p><h2 id="home-journal-title">Notes from the chairs and the shelf.</h2></div><a class="text-link" href="pages/journal.html">All grooming notes</a></div>
         <div id="journal-preview" class="journal-preview"></div>
       </section>
-
-      <section class="visit-band" aria-labelledby="visit-title">
-        <div class="visit-band__inner">
-          <div>
-            <p class="eyebrow">Visit</p>
-            <h2 id="visit-title">Books closed on Mondays. Chairs open Tuesday.</h2>
-            <p>We take walk-ins all week and hold a few evening slots on Thursdays and Fridays for beard work and shaves.</p>
-          </div>
-          <div class="visit-band__meta">
-            <div><span>Hours</span><strong>Tue to Sat, 09:00 - 19:00</strong></div><div><span>Shop</span><strong>Unit 4, Comb Arcade</strong></div>
-            <a class="btn btn--primary btn--sm" href="pages/visit.html">Plan your visit</a>
-          </div>
-        </div>
+      <section class="bb-find" aria-labelledby="visit-title">
+        <div class="bb-find__address"><p class="eyebrow">Find the shop</p><h2 id="visit-title">Books closed on Mondays. Chairs open Tuesday.</h2><p>We take walk-ins all week and hold a few evening slots on Thursdays and Fridays for beard work and shaves.</p><div class="bb-find__meta"><div><span>Hours</span><strong>Tue to Sat, 09:00 - 19:00</strong></div><div><span>Shop</span><strong>Unit 4, Comb Arcade</strong></div><a class="btn btn--primary btn--sm" href="pages/visit.html">Plan your visit</a></div></div>
+        <div class="bb-find__map" aria-hidden="true"><div class="bb-map-grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><strong>Comb Arcade</strong><small>Unit 4 / step-free from the lane</small></div>
       </section>
     </main>
 

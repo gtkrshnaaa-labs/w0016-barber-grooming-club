@@ -26,16 +26,16 @@
     "title": "Ironcomb Barber and Grooming Club complete site from PRD",
     "summary": "Design stock barber grooming club site with service price list, grooming journal, appointment tray, and shop visit guide.",
     "status": "verified",
-    "revision": 1,
-    "created_at": "2026-12-16T12:39:13.048767Z",
-    "sealed_at": "2026-12-16T12:39:13.048767Z"
+    "revision": 2,
+    "created_at": "2026-12-16T21:58:58.229371Z",
+    "sealed_at": "2026-12-16T21:58:58.229371Z"
   },
   "project": {
     "name": "Ironcomb Barber and Grooming Club",
     "path": "w0016-barber-grooming-club",
     "branch": "devv",
-    "commit": "da5d2b0a672576d9d2e279e615cd00fa1e1661dd",
-    "task_file": "tasks/003-unique-original-redesign.md"
+    "commit": "92f6bfb152dbe54db5685aa9b5dbe0b3af3f9bef",
+    "task_file": "tasks/003-redesign-unique-layout-and-sections.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -50,8 +50,8 @@
   "tests": {
     "command": "npx playwright test --config tests/playwright.config.js",
     "spec": "tests/e2e/site.spec.js",
-    "expected": 11,
-    "passed": 11,
+    "expected": 10,
+    "passed": 10,
     "failed": 0,
     "flaky": 0
   },
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "327c59a24877b58a6cc8c01a9ea42e1195700129b462819049cc6fbd32f933d6",
-      "bytes": 354669
+      "sha256": "735b6b8eda377cf82cc37423de16c7622e65c139ec442a61b01486beebbba4b2",
+      "bytes": 367146
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "d0b34b21d8fac518b46e2002e5d7769519f51c9f385181645a9a3624575776e7",
-      "bytes": 247615
+      "sha256": "154c6f5632a28f0b9a75b238bbf0e163f19bc2a7bc63700d4a7260ede11660fc",
+      "bytes": 285205
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/services.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "71e2940b82b0ff7414a87e3287bc5d3a13dd7954181ee0e42a68f250d1dfb1c0",
-      "bytes": 238244
+      "sha256": "45f4ba0a2821541b9e63d3d0327a241baf1437123cc7b70dd6a63e723d1161ca",
+      "bytes": 222142
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-001/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/services.html",
       "feature": "catalog",
@@ -150,13 +150,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9bc38b705dc6f131121bb6e2f23ec70cf8a471d78051060589917879a13203db",
-      "bytes": 167031
+      "sha256": "192338bf98ccca86280d2b0ddd48f47000e890f73496f267b301ed47d05b6abc",
+      "bytes": 162243
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-001/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/services.html",
       "feature": "search",
@@ -170,13 +170,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "267c4595f49db1964cb65a171a2521794eb10c910b631cd14af3c1d92f41d357",
-      "bytes": 119518
+      "sha256": "c480b2f07ac61fccd591fa45b19ef380e7aa044ef4a04755d869712295ef8992",
+      "bytes": 97861
     },
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-001/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/services.html",
       "feature": "filter",
@@ -190,13 +190,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7345da1ffd3b66606c9e68545e2bc6d8065dafa66c51799ee4749710c14b1977",
-      "bytes": 151393
+      "sha256": "e3cb131ec9ea5beb4888cc3f2da45e5e67a3fe9fb509211131bf8274827381b3",
+      "bytes": 130803
     },
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-001/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/services.html",
       "feature": "search",
@@ -210,13 +210,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a9b30e1b0db0f56344250aa2a65889d20be80a52535fa560ccd89eaa36f5d7d8",
-      "bytes": 124865
+      "sha256": "b612f27a170d2c49c42e2e40288e0fb84245e54d0f3f3f3c8e28878102f2cd78",
+      "bytes": 103490
     },
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-001/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/services.html",
       "feature": "quick look dialog",
@@ -230,13 +230,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "88be4ada1301e800d994b1d78e17dc87473e17761eb499c248420dbf007d8930",
-      "bytes": 102393
+      "sha256": "8728f8ff06df3eee59c99282f462268c54134bb5e48624a9b1ffd3738799106a",
+      "bytes": 106082
     },
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/services.html",
       "feature": "tray drawer",
@@ -250,13 +250,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "fd2862d82ff5203dc48f2942e8e71808a07e176b361fd3832027d39e8f3a94ed",
-      "bytes": 90473
+      "sha256": "57df5550cd8cdfdab22934909a9716a4e31c86bbf3bb56a59b26ed997aa7f39a",
+      "bytes": 106796
     },
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/services.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "91afe21977f2f18dbaaf28bdacfea29f636014096a1c70df1ae336a9b3f39b45",
-      "bytes": 89213
+      "sha256": "7b6bcc0fa64b24adb1f70bb3cd750bda8e556d4907e0250873f0f1e65218a9ce",
+      "bytes": 103127
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-001/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/services.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0ec39a94972f99feab6e9ea290e8149b107fe4d8e3e05ee82b1550a23dac17c3",
-      "bytes": 239380
+      "sha256": "2c2b0d7c9fa9a73378e0a4b60899476487f24d94b3f4f0be9ae247cecf8aacc7",
+      "bytes": 222793
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-001/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/services/classic-scissor-cut.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "c5ea7a4a7c1d78768ecd84b6d3cf70c98987d35f2a8e54cb2e2d943d17cdab9f",
-      "bytes": 240811
+      "sha256": "8896cc49c15c4d91f6f65653c9688e7167bb01b308b4c2de18670dd54acdc1f7",
+      "bytes": 218219
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-001/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/services/classic-scissor-cut.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "4c933bc6241e549b70865173a6d3029ba2031aad30d85f59cd62ef051184f4bd",
-      "bytes": 175173
+      "sha256": "ee5a3403e330d6e6662143a9df70eaee9403f7eb5f082d80ae78a75d311512b3",
+      "bytes": 177569
     },
     {
       "id": "journal-index",
       "file": "14-journal-index.jpg",
-      "relativePath": "screenshots/run-001/14-journal-index.jpg",
+      "relativePath": "screenshots/run-002/14-journal-index.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -350,13 +350,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0d6848cd43d2c75a4605a5c8cb2ad493e0baf8bdd8f962544eeb7132706b5fd9",
-      "bytes": 202979
+      "sha256": "c58aba65671729546945b650b034253e0627250d08ad8cca3614b7b006cc6e1a",
+      "bytes": 145260
     },
     {
       "id": "journal-post",
       "file": "15-journal-post.jpg",
-      "relativePath": "screenshots/run-001/15-journal-post.jpg",
+      "relativePath": "screenshots/run-002/15-journal-post.jpg",
       "state": "desktop",
       "page": "/pages/journal/strop-and-blade.html",
       "feature": "journal article",
@@ -370,13 +370,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "92d9b75d030ca2d0d4b71440887e60b5816666e6b2a3bdb75568bf1e29ac1554",
-      "bytes": 130236
+      "sha256": "1bfe6794284906f3737def9e7b935cb05c3cf89c39dc5fb61d4558071a81666f",
+      "bytes": 131629
     },
     {
       "id": "visit-desktop",
       "file": "16-visit-desktop.jpg",
-      "relativePath": "screenshots/run-001/16-visit-desktop.jpg",
+      "relativePath": "screenshots/run-002/16-visit-desktop.jpg",
       "state": "desktop",
       "page": "/pages/visit.html",
       "feature": "visit",
@@ -390,13 +390,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "356f1c9bb41c0730c2448a10154c8549c9dead54f40850711343757290a3cc4b",
-      "bytes": 151718
+      "sha256": "228363ec54e3185900a07e21fc3a3569ed0f6d9f8a194e0980dab1b43eb5c934",
+      "bytes": 132501
     },
     {
       "id": "aftercare-desktop",
       "file": "17-aftercare-desktop.jpg",
-      "relativePath": "screenshots/run-001/17-aftercare-desktop.jpg",
+      "relativePath": "screenshots/run-002/17-aftercare-desktop.jpg",
       "state": "desktop",
       "page": "/pages/aftercare.html",
       "feature": "aftercare",
@@ -410,20 +410,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a8749c186e2c58f07457a85e0f3321187890e2489ab873db34356325900c1bab",
-      "bytes": 157492
+      "sha256": "15cb8fa0e97e34157375dc8a904b2ff49910ae8b89b6b55b5da8d2320382a6ea",
+      "bytes": 136018
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T12:39:13.048767Z",
-    "markdownSha256": "afd16611431d3e2986db7127c8282a328857ae23696e12c45a125735472cb9c0",
-    "pdfSha256": "eef92a84d932015359b2993fc6609f8654426443bd9f600cb2ee73b935968b6d",
-    "seal": "35f09dbb11a029be3a625626ffac6a7ce2340de4031cbe7f96ece25c157976db"
+    "runAt": "2026-12-16T21:58:58.229371Z",
+    "markdownSha256": "add0c04df1f70e0c959e8d0fa87fb7280246c6fe9b4e540e73a8ed2ec51d0d8e",
+    "pdfSha256": "259db9247d5e9cf38fd47cfe2eefa1c34d279ccdb97139c74c5bed80547c5452",
+    "seal": "5e6400105f0c71986f92cfe1e043dc16955fe5dd4ef030b10e482e3679f8cceb"
   },
   "summary": {
     "total": 17,
@@ -442,11 +442,19 @@
       "runId": "run-001",
       "date": "2026-12-16T12:39:13.048767Z",
       "summary": "Initial sealed verification package with 17 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-16T21:58:58.229371Z",
+      "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 17 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "35f09dbb11a029be3a625626ffac6a7ce2340de4031cbe7f96ece25c157976db",
+    "digest": "5e6400105f0c71986f92cfe1e043dc16955fe5dd4ef030b10e482e3679f8cceb",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }

@@ -2,16 +2,16 @@
   "schema": "verification-global-manifest/v2",
   "status": "verified",
   "score": 100,
-  "updated_at": "2026-12-16T12:39:13.987057Z",
+  "updated_at": "2026-12-16T21:58:59.771985Z",
   "project": "Ironcomb Barber and Grooming Club",
   "packages": [
     {
       "id": "task-002-barber-grooming-club",
       "path": "tasks/task-002-barber-grooming-club",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
       "evidence": "17/17",
-      "seal": "35f09dbb11a029be3a625626ffac6a7ce2340de4031cbe7f96ece25c157976db"
+      "seal": "5e6400105f0c71986f92cfe1e043dc16955fe5dd4ef030b10e482e3679f8cceb"
     }
   ],
   "totals": {
@@ -22,5 +22,5 @@
     "tests_total": 11,
     "accessibility_violations": 0
   },
-  "seal": "64e979966984f7ad4909c5ea564fafaa013e8717058e55f5b9d7352053ae04c4"
+  "seal": "abd1a5f43f19260d469ffabf22cf2de6c84ba78bb9fe93d1f710e37d83d02fa9"
 }

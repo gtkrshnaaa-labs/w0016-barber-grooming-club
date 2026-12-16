@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visit | Ironcomb</title>
+    <meta name="description" content="Design stock barber grooming club site with service price list, grooming journal, appointment tray, and shop visit guide." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;600;700;800;900&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="visit" data-nav="visit">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">The shop</p>
+        <h1>Find the chairs in Comb Arcade.</h1>
+        <p class="lede">Four chairs, one row of mirrors, and a small bench by the window. Walk-ins are welcome whenever a chair is free.</p>
+      </section>
+      <section class="section info-section" aria-label="Visit">
+        <div class="info-block">
+          <h2>Hours</h2>
+          <p>Tuesday to Saturday, 09:00 to 19:00. Last walk-in is taken at 18:15. Closed Sunday and Monday.</p>
+          <ul class="info-list"><li>Tuesday to Friday 09:00 to 19:00</li><li>Saturday 08:30 to 17:00</li><li>Appointment requests answered by text</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>Finding the shop</h2>
+          <p>Unit 4, Comb Arcade, off the old market lane. There is step-free access from the arcade side.</p>
+          <div class="info-cards"><article class="info-card"><h3>Shop</h3><p>Unit 4, Comb Arcade, on the market lane.</p></article><article class="info-card"><h3>Transit</h3><p>Six minutes from Market Square metro.</p></article><article class="info-card"><h3>Walk-ins</h3><p>Four chairs, with a bench for waiting.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>Before your visit</h2>
+          <p>Come with dry hair if you can. If you are asking for a dramatic change, bring a photo or a clear idea and we will talk it through before the scissors start.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>

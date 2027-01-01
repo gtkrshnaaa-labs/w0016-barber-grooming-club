@@ -1,26 +1,64 @@
 {
-  "schema": "verification-global-manifest/v2",
-  "status": "verified",
-  "score": 100,
-  "updated_at": "2026-12-16T21:58:59.771985Z",
-  "project": "Ironcomb Barber and Grooming Club",
-  "packages": [
+  "project": "w0016-barber-grooming-club",
+  "designSystem": "default-monochrome-light",
+  "generatedAt": "2027-01-01T09:05:37.696Z",
+  "screenshots": [
     {
-      "id": "task-002-barber-grooming-club",
-      "path": "tasks/task-002-barber-grooming-club",
-      "revision": 2,
-      "score": 100,
-      "evidence": "17/17",
-      "seal": "5e6400105f0c71986f92cfe1e043dc16955fe5dd4ef030b10e482e3679f8cceb"
+      "id": "01",
+      "file": "screenshots/w0016-barber-grooming-club/01-home-hero-desktop.jpg",
+      "label": "Home Hero (Desktop 1440x900)",
+      "bytes": 120454,
+      "sha256": "1de1b96220244a0bc7b3aa483cc25462f948a88673418675ff6519deda4cc109"
+    },
+    {
+      "id": "02",
+      "file": "screenshots/w0016-barber-grooming-club/02-home-full-desktop.jpg",
+      "label": "Home Full Page (Desktop)",
+      "bytes": 522731,
+      "sha256": "6e516c0b860f55ccfa7ce980f00c88c3f9a22acda5c9b90169f6ed69952bfb1c"
+    },
+    {
+      "id": "03",
+      "file": "screenshots/w0016-barber-grooming-club/03-catalog-desktop.jpg",
+      "label": "Catalog (pages/services.html)",
+      "bytes": 278891,
+      "sha256": "01b8755c0c6952294d52213155c591c5504750d65086943826f81b66acb9a266"
+    },
+    {
+      "id": "04",
+      "file": "screenshots/w0016-barber-grooming-club/05-detail-desktop.jpg",
+      "label": "Item Detail (Classic Scissor Cut)",
+      "bytes": 328883,
+      "sha256": "9fef40013389ceae4f8ed5b30cc2270bb68d6994f2e1b10b51c65b5d056051e2"
+    },
+    {
+      "id": "05",
+      "file": "screenshots/w0016-barber-grooming-club/06-journal-desktop.jpg",
+      "label": "Journal Index (pages/journal.html)",
+      "bytes": 174975,
+      "sha256": "e40e10aafc94115c1867c251fbf4207847156ddb4bc86d0a9a40afe4b247d695"
+    },
+    {
+      "id": "06",
+      "file": "screenshots/w0016-barber-grooming-club/07-article-desktop.jpg",
+      "label": "Journal Article (pages/journal/strop-and-blade.html)",
+      "bytes": 148862,
+      "sha256": "3f1dd344179b6d35ab26118b573e8745c50cd2ed88955498d1beda639bb280dc"
+    },
+    {
+      "id": "07",
+      "file": "screenshots/w0016-barber-grooming-club/08-home-hero-mobile.jpg",
+      "label": "Home Hero (Mobile 390x844)",
+      "bytes": 58883,
+      "sha256": "35b0541d3885e07e260d16ac3aa1da7343c6dfdbe1d3f86260bae0a86c3e1fbd"
+    },
+    {
+      "id": "08",
+      "file": "screenshots/w0016-barber-grooming-club/09-home-full-mobile.jpg",
+      "label": "Home Full Page (Mobile)",
+      "bytes": 399455,
+      "sha256": "a379bc58a6d69c6bb37a8da77b33dfedc073d424c3888dc6ea61f4631c610669"
     }
   ],
-  "totals": {
-    "sealed_packages": 1,
-    "packages_at_100": 1,
-    "evidence_passed": 17,
-    "tests_passed": 11,
-    "tests_total": 11,
-    "accessibility_violations": 0
-  },
-  "seal": "abd1a5f43f19260d469ffabf22cf2de6c84ba78bb9fe93d1f710e37d83d02fa9"
+  "browserErrors": []
 }

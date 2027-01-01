@@ -19,8 +19,8 @@
       "Wash, cut, style",
       "Satin finish"
     ],
-    "tint": "#f0e8dc",
-    "image": "assets/images/items/classic-scissor-cut.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/classic-scissor-cut.jpg",
     "facts": [
       [
         "Chair time",
@@ -77,8 +77,8 @@
       "Clipper fade, line-up",
       "Matte finish"
     ],
-    "tint": "#efe6d9",
-    "image": "assets/images/items/skin-fade.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/skin-fade.jpg",
     "facts": [
       [
         "Chair time",
@@ -135,8 +135,8 @@
       "Two passes, towel, balm",
       "Soft balm"
     ],
-    "tint": "#eee5d8",
-    "image": "assets/images/items/traditional-shave.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/traditional-shave.jpg",
     "facts": [
       [
         "Chair time",
@@ -193,8 +193,8 @@
       "Trim, outline, oil",
       "Light oil"
     ],
-    "tint": "#f1e9db",
-    "image": "assets/images/items/beard-shape.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/beard-shape.jpg",
     "facts": [
       [
         "Chair time",
@@ -251,8 +251,8 @@
       "Hot towel, razor, balm",
       "Moisturised"
     ],
-    "tint": "#efe6d8",
-    "image": "assets/images/items/head-shave.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/head-shave.jpg",
     "facts": [
       [
         "Chair time",
@@ -309,8 +309,8 @@
       "Two cuts and washes",
       "Light styling"
     ],
-    "tint": "#f0e9dc",
-    "image": "assets/images/items/father-son-cut.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/father-son-cut.jpg",
     "facts": [
       [
         "Chair time",
@@ -367,8 +367,8 @@
       "Tone blend, rinse, dry",
       "Natural tone"
     ],
-    "tint": "#ece4da",
-    "image": "assets/images/items/grey-blending.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/grey-blending.jpg",
     "facts": [
       [
         "Chair time",
@@ -425,8 +425,8 @@
       "Wash, tidy, towel",
       "Fresh finish"
     ],
-    "tint": "#f2ebde",
-    "image": "assets/images/items/hot-towel-reset.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/hot-towel-reset.jpg",
     "facts": [
       [
         "Chair time",

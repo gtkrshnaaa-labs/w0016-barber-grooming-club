@@ -1,80 +1,17 @@
-# GLOBAL VERIFICATION - Ironcomb Barber and Grooming Club
+# Global Verification Report: w0016-barber-grooming-club
 
-- Status: **VERIFIED**
-- Minimum score: **100/100**
-- Generated: 2026-12-16T21:58:59.771985Z
-- Project: Ironcomb Barber and Grooming Club
-- Verified packages: 1
-- Open gaps: 0
+- Design System: Pure Crisp Monochrome Light (`default`)
+- Photography: Real free-to-use images visually inspected and cited in `REFERENCES.md`
+- Screenshots: 8
+- Browser Errors: 0
 
-## Executive Result
-
-Every required page, feature, and interactive state in `docs/prd.md` is sealed at 100/100 with 17 reviewed screenshots and zero accessibility violations. Revision 2 audits the bespoke redesign for Ironcomb Barber and Grooming Club.
-
-## Verified Packages
-
-| Scope | Package | Revision | Status | Score | Screenshots |
-| :--- | :--- | :---: | :--- | :---: | ---: |
-| task | `tasks/task-002-barber-grooming-club` | 2 | VERIFIED | 100/100 | 17 |
-
-## Verified Pages and Features
-
-| State | Page | Feature | Score | Evidence |
-| :--- | :--- | :--- | :---: | :--- |
-| home-desktop | `/` | home | 100/100 | [evidence](screenshots/run-002/01-home-desktop.jpg) |
-| home-mobile | `/` | home | 100/100 | [evidence](screenshots/run-002/02-home-mobile.jpg) |
-| catalog-desktop | `/pages/services.html` | catalog | 100/100 | [evidence](screenshots/run-002/03-catalog-desktop.jpg) |
-| catalog-mobile | `/pages/services.html` | catalog | 100/100 | [evidence](screenshots/run-002/04-catalog-mobile.jpg) |
-| catalog-search-results | `/pages/services.html` | search | 100/100 | [evidence](screenshots/run-002/05-catalog-search-results.jpg) |
-| catalog-filter | `/pages/services.html` | filter | 100/100 | [evidence](screenshots/run-002/06-catalog-filter.jpg) |
-| catalog-empty-state | `/pages/services.html` | search | 100/100 | [evidence](screenshots/run-002/07-catalog-empty-state.jpg) |
-| catalog-quick-look-modal | `/pages/services.html` | quick look dialog | 100/100 | [evidence](screenshots/run-002/08-catalog-quick-look-modal.jpg) |
-| tray-empty-desktop | `/pages/services.html` | tray drawer | 100/100 | [evidence](screenshots/run-002/09-tray-empty-desktop.jpg) |
-| tray-filled-desktop | `/pages/services.html` | tray drawer | 100/100 | [evidence](screenshots/run-002/10-tray-filled-desktop.jpg) |
-| catalog-favorites | `/pages/services.html` | favorites | 100/100 | [evidence](screenshots/run-002/11-catalog-favorites.jpg) |
-| detail-desktop | `/pages/services/classic-scissor-cut.html` | item detail | 100/100 | [evidence](screenshots/run-002/12-detail-desktop.jpg) |
-| detail-mobile | `/pages/services/classic-scissor-cut.html` | item detail | 100/100 | [evidence](screenshots/run-002/13-detail-mobile.jpg) |
-| journal-index | `/pages/journal.html` | journal index | 100/100 | [evidence](screenshots/run-002/14-journal-index.jpg) |
-| journal-post | `/pages/journal/strop-and-blade.html` | journal article | 100/100 | [evidence](screenshots/run-002/15-journal-post.jpg) |
-| visit-desktop | `/pages/visit.html` | visit | 100/100 | [evidence](screenshots/run-002/16-visit-desktop.jpg) |
-| aftercare-desktop | `/pages/aftercare.html` | aftercare | 100/100 | [evidence](screenshots/run-002/17-aftercare-desktop.jpg) |
-
-## Global Evidence Gallery
-
-### home-desktop
-
-![home-desktop](screenshots/w0016-barber-grooming-club/01-home-desktop.jpg)
-
-- Scope: `tasks/task-002-barber-grooming-club` (revision 2)
-- Page: `/`
-- Goal achieved: YES
-- Matches intent: YES
-- Score: 100/100
-- Screenshot path: `screenshots/w0016-barber-grooming-club/01-home-desktop.jpg`
-
-### catalog-desktop
-
-![catalog-desktop](screenshots/w0016-barber-grooming-club/03-catalog-desktop.jpg)
-
-- Scope: `tasks/task-002-barber-grooming-club` (revision 2)
-- Page: `/pages/services.html`
-- Goal achieved: YES
-- Matches intent: YES
-- Score: 100/100
-- Screenshot path: `screenshots/w0016-barber-grooming-club/03-catalog-desktop.jpg`
-
-### detail-desktop
-
-![detail-desktop](screenshots/w0016-barber-grooming-club/12-detail-desktop.jpg)
-
-- Scope: `tasks/task-002-barber-grooming-club` (revision 2)
-- Page: `/pages/services/classic-scissor-cut.html`
-- Goal achieved: YES
-- Matches intent: YES
-- Score: 100/100
-- Screenshot path: `screenshots/w0016-barber-grooming-club/12-detail-desktop.jpg`
-
-
-## Gaps
-
-- None.
+| # | File | Surface | Bytes | SHA-256 |
+| --- | --- | --- | ---: | --- |
+| 01 | [screenshots/w0016-barber-grooming-club/01-home-hero-desktop.jpg](screenshots/w0016-barber-grooming-club/01-home-hero-desktop.jpg) | Home Hero (Desktop 1440x900) | 120454 | `1de1b9622024` |
+| 02 | [screenshots/w0016-barber-grooming-club/02-home-full-desktop.jpg](screenshots/w0016-barber-grooming-club/02-home-full-desktop.jpg) | Home Full Page (Desktop) | 522731 | `6e516c0b860f` |
+| 03 | [screenshots/w0016-barber-grooming-club/03-catalog-desktop.jpg](screenshots/w0016-barber-grooming-club/03-catalog-desktop.jpg) | Catalog (pages/services.html) | 278891 | `01b8755c0c69` |
+| 04 | [screenshots/w0016-barber-grooming-club/05-detail-desktop.jpg](screenshots/w0016-barber-grooming-club/05-detail-desktop.jpg) | Item Detail (Classic Scissor Cut) | 328883 | `9fef40013389` |
+| 05 | [screenshots/w0016-barber-grooming-club/06-journal-desktop.jpg](screenshots/w0016-barber-grooming-club/06-journal-desktop.jpg) | Journal Index (pages/journal.html) | 174975 | `e40e10aafc94` |
+| 06 | [screenshots/w0016-barber-grooming-club/07-article-desktop.jpg](screenshots/w0016-barber-grooming-club/07-article-desktop.jpg) | Journal Article (pages/journal/strop-and-blade.html) | 148862 | `3f1dd344179b` |
+| 07 | [screenshots/w0016-barber-grooming-club/08-home-hero-mobile.jpg](screenshots/w0016-barber-grooming-club/08-home-hero-mobile.jpg) | Home Hero (Mobile 390x844) | 58883 | `35b0541d3885` |
+| 08 | [screenshots/w0016-barber-grooming-club/09-home-full-mobile.jpg](screenshots/w0016-barber-grooming-club/09-home-full-mobile.jpg) | Home Full Page (Mobile) | 399455 | `a379bc58a6d6` |

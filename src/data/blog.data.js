@@ -15,7 +15,7 @@
       "It is quiet, repetitive work and a good way to end the day after the last chair."
     ],
     "related": "traditional-shave",
-    "image": "assets/images/items/traditional-shave.png"
+    "image": "assets/images/items/traditional-shave.jpg"
   },
   {
     "slug": "how-often-for-a-fade",
@@ -30,7 +30,7 @@
       "If you wash your hair less often and use a light tonic, the shape holds longer. We will tell you honestly when to come back."
     ],
     "related": "skin-fade",
-    "image": "assets/images/items/skin-fade.png"
+    "image": "assets/images/items/skin-fade.jpg"
   },
   {
     "slug": "beard-shaping-by-jaw-line",
@@ -45,7 +45,7 @@
       "Length is the last decision. Once the outline is clean, it is easy to see which length suits the rest of your cut."
     ],
     "related": "beard-shape",
-    "image": "assets/images/items/beard-shape.png"
+    "image": "assets/images/items/beard-shape.jpg"
   },
   {
     "slug": "what-the-hot-towel-does",
@@ -60,7 +60,7 @@
       "The second towel, cold, closes the skin after the lather is gone. It is a small ritual that changes the result."
     ],
     "related": "had-towel-reset",
-    "image": "assets/images/items/had-towel-reset.png"
+    "image": "assets/images/items/had-towel-reset.jpg"
   }
 ];
 })(window.IroncombApp = window.IroncombApp || {});
